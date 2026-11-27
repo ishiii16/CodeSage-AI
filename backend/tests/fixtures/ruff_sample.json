@@ -1,0 +1,23 @@
+[
+  {
+    "code": "F401",
+    "filename": "/tmp/sandbox/pkg/app.py",
+    "location": {"row": 1, "column": 8},
+    "end_location": {"row": 1, "column": 10},
+    "message": "`os` imported but unused"
+  },
+  {
+    "code": "B006",
+    "filename": "/tmp/sandbox/pkg/app.py",
+    "location": {"row": 4, "column": 9},
+    "end_location": {"row": 4, "column": 11},
+    "message": "Do not use mutable data structures for argument defaults"
+  },
+  {
+    "code": "F821",
+    "filename": "/tmp/sandbox/pkg/app.py",
+    "location": {"row": 6, "column": 12},
+    "end_location": {"row": 6, "column": 13},
+    "message": "Undefined name `y`"
+  }
+]

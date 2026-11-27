@@ -4,3 +4,12 @@ pydantic
 python-multipart
 httpx
 pytest
+ruff
+bandit
+radon
+pandas
+pyarrow
+sqlalchemy
+scikit-learn
+joblib
+shap

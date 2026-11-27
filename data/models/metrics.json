@@ -1,0 +1,90 @@
+{
+  "selected_model": "logistic_regression",
+  "feature_columns": [
+    "tool_is_bandit",
+    "severity_num",
+    "confidence_num",
+    "is_security",
+    "is_bug_risk",
+    "is_style",
+    "line_span",
+    "file_loc",
+    "file_sloc",
+    "file_num_functions",
+    "file_max_cc",
+    "file_avg_cc",
+    "in_function",
+    "func_loc",
+    "func_complexity",
+    "max_nesting_depth",
+    "num_params",
+    "is_test_file",
+    "file_finding_count",
+    "line_density"
+  ],
+  "dataset_summary": {
+    "total_rows": 1086,
+    "train_rows": 957,
+    "test_rows": 129,
+    "train_positives": 152,
+    "test_positives": 9,
+    "train_projects": [
+      "PySnooper",
+      "cookiecutter",
+      "fastapi",
+      "sanic",
+      "thefuck",
+      "tornado"
+    ],
+    "test_projects": [
+      "httpie",
+      "tqdm"
+    ]
+  },
+  "baseline": {
+    "pr_auc": 0.1603,
+    "roc_auc": 0.7875,
+    "precision_at_5": 0.0,
+    "precision_at_10": 0.0,
+    "precision_at_20": 0.25,
+    "recall_at_20": 0.5556
+  },
+  "models": {
+    "logistic_regression": {
+      "pr_auc": 0.3086,
+      "roc_auc": 0.7648,
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "precision_at_20": 0.3,
+      "recall_at_20": 0.6667
+    },
+    "random_forest": {
+      "pr_auc": 0.1357,
+      "roc_auc": 0.7019,
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "precision_at_20": 0.1,
+      "recall_at_20": 0.2222
+    },
+    "hist_gradient_boosting": {
+      "pr_auc": 0.072,
+      "roc_auc": 0.3843,
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "precision_at_20": 0.1,
+      "recall_at_20": 0.2222
+    }
+  },
+  "shap_summary": {
+    "func_complexity": 1.6048,
+    "func_loc": 1.0863,
+    "file_finding_count": 0.4196,
+    "file_sloc": 0.3985,
+    "file_max_cc": 0.3915,
+    "max_nesting_depth": 0.3411,
+    "file_loc": 0.3198,
+    "is_style": 0.2958,
+    "is_security": 0.2614,
+    "file_num_functions": 0.257
+  }
+}
